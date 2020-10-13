@@ -9,7 +9,7 @@ For use the 'jar', do the following:
 * for running: * cmd > java -jar ka-alpha.jar;
 * execute the commands of the 'java-ka';
 
-More detail all commands in ...
+More detail all commands in <https://github.com/DanielSDutra/java-ka/wiki/B.-Running-Jar>
 
 ***
 ## To use the 'codes'
