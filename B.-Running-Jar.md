@@ -2,27 +2,27 @@
 
 ***
 
-## isExists('strCommand'):
+## isExists('strPath'):
 
 ***
 
-## whatIs('strCommand'):
+## whatIs('strPath'):
 
 ***
 
-## listAll('strCommand'):
+## listAll('strPath'):
 
 ***
 
-## listAll('strCommand', [ASC|DESC]):
+## listAll('strPath', [ASC|DESC]):
 
 ***
 
-## listAll('strCommand', Regex):
+## listAll('strPath', Regex):
 
 ***
 
-## listAll('strCommand', Regex, [ASC|DESC]):
+## listAll('strPath', Regex, [ASC|DESC]):
 
 ***
 
