@@ -1,0 +1,19 @@
+# How use
+You can use java-ka by 'jar' or by 'code'.
+
+***
+
+## To use the 'jar'
+For use the 'jar', do the following:
+* download 'ka-alpha.jar';
+* for running: * cmd > java -jar ka-alpha.jar;
+* execute the commands of the 'java-ka';
+
+More detail all commands in ...
+
+***
+## To use the 'codes'
+For use the 'codes', do the following:
+* download file 'ka';
+* insert into your favorite editor (Eclipse, Visual Code, etc);
+* use or edit as provided in the license
