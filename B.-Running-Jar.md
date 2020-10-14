@@ -1,57 +1,19 @@
 # Running Jar
 
-***
+Running the 'Jar' into prompt, you have access to commands:
 
-## isExists('strPath'):
-![isExists_001.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/isExists_001.jpg)
+* **isExists('strPath'):** more info https://github.com/DanielSDutra/java-ka/wiki/C01.--Command-isExists('strPath');
 
-![isExists_002.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/isExists_002.jpg)
-***
+* **whatIs('strPath'):** more info https://github.com/DanielSDutra/java-ka/wiki/C02.-Command-whatIs('strPath');
 
-## whatIs('strPath'):
+* **listAll('strPath'):** more info https://github.com/DanielSDutra/java-ka/wiki/C03.-Command-listAll('strPath');
 
-![whatIs_001.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/whatIs_001.jpg)
+* **listAll('strPath', [ASC|DESC]):** more info https://github.com/DanielSDutra/java-ka/wiki/C04.-Command-listAll('strPath',-%5BASC%7CDESC%5D);
 
-![whatIs_002.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/whatIs_002.jpg)
-***
+* **listAll('strPath', Regex):** more info https://github.com/DanielSDutra/java-ka/wiki/C05.-Command-listAll('strPath',-Regex);
 
-## listAll('strPath'):
+* **listAll('strPath', Regex, [ASC|DESC]):** more info https://github.com/DanielSDutra/java-ka/wiki/C06.-Command-listAll('strPath',-Regex,-%5BASC%7CDESC%5D);
 
-![listAll_001.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/listAll_001.jpg)
+* **clear():** more info https://github.com/DanielSDutra/java-ka/wiki/C07.-Command-clear();
 
-![listAll_002.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/listAll_002.jpg)
-***
-
-## listAll('strPath', [ASC|DESC]):
-
-![listAllOrderBy_001.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/listAllOrderBy_001.jpg)
-
-![listAllOrderBy_002.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/listAllOrderBy_002.jpg)
-***
-
-## listAll('strPath', Regex):
-
-![listAllRegex_001.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/listAllRegex_001.jpg)
-
-![listAllRegex_002.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/listAllRegex_002.jpg)
-***
-
-## listAll('strPath', Regex, [ASC|DESC]):
-
-![listAllRegexAndOrderBy_001.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/listAllRegexAndOrderBy_001.jpg)
-
-![listAllRegexAndOrderBy_002.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/listAllRegexAndOrderBy_002.jpg)
-***
-
-## clear():
-
-![clear_001.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/clear_001.jpg)
-
-![clear_002.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/clear_002.jpg)
-
-![clear_003.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/clear_003.jpg)
-***
-
-## exit():
-
-![exit_001.jpg](https://raw.githubusercontent.com/DanielSDutra/java-ka/main/resources/img/exit_001.jpg)
+* **exit():** more info https://github.com/DanielSDutra/java-ka/wiki/C08.-Command-exit();
