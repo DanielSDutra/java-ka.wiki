@@ -6,6 +6,7 @@ You can use java-ka by 'jar' or by 'code'.
 ## To use the 'jar'
 For use the 'jar', do the following:
 * download 'ka-alpha.jar';
+* running cmd;
 * go to dir of the 'ka-alpha.jar';
 * for running: * cmd > java -jar ka-alpha.jar;
 * execute the commands of the 'java-ka';
