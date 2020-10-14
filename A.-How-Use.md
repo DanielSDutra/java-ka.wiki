@@ -11,6 +11,13 @@ For use the 'jar', do the following:
 
 More detail all commands in '**B. Running Jar**' (<https://github.com/DanielSDutra/java-ka/wiki/B.-Running-Jar>)
 
+## To import the 'jar'
+
+For import the 'jar', do the following:
+* download 'ka-alpha.jar';
+* add into your favorite editor (Eclipse, Visual Code, etc);;
+* import into your class;
+
 ***
 ## To use the 'codes'
 For use the 'codes', do the following:
